@@ -66,3 +66,5 @@ AfterAll(async function () {
     // Ferme Chromium une fois tous les scénarios terminés.
     await browser.close();
 })
+
+//test github action
