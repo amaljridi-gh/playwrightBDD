@@ -1,0 +1,6 @@
+payment: 
+  cardName: "cardTest"
+  cardNumber: "4111111111111"
+  cvc: "123"
+  expiryMonth: "11"
+  expiryYear: "2030"

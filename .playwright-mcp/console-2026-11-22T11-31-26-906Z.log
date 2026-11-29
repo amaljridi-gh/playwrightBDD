@@ -1,0 +1,57 @@
+[     945ms] [ERROR] Mixed Content: The page at 'https://automationexercise.com/login' was loaded over HTTPS, but requested an insecure stylesheet 'http://fonts.googleapis.com/css?family=Roboto:400,300,400italic,500,700,100'. This request has been blocked; the content must be served over HTTPS. @ https://automationexercise.com/login:19
+[     945ms] [ERROR] Mixed Content: The page at 'https://automationexercise.com/login' was loaded over HTTPS, but requested an insecure stylesheet 'http://fonts.googleapis.com/css?family=Open+Sans:400,800,300,600,700'. This request has been blocked; the content must be served over HTTPS. @ https://automationexercise.com/login:19
+[     945ms] [ERROR] Mixed Content: The page at 'https://automationexercise.com/login' was loaded over HTTPS, but requested an insecure stylesheet 'http://fonts.googleapis.com/css?family=Abel'. This request has been blocked; the content must be served over HTTPS. @ https://automationexercise.com/login:19
+[     952ms] [VERBOSE] [DOM] Input elements should have autocomplete attributes (suggested: "current-password"): (More info: https://goo.gl/9p2vKq) %o @ https://automationexercise.com/login:1
+[    8834ms] [ERROR] Mixed Content: The page at 'https://automationexercise.com/signup' was loaded over HTTPS, but requested an insecure stylesheet 'http://fonts.googleapis.com/css?family=Roboto:400,300,400italic,500,700,100'. This request has been blocked; the content must be served over HTTPS. @ https://automationexercise.com/signup:19
+[    8834ms] [ERROR] Mixed Content: The page at 'https://automationexercise.com/signup' was loaded over HTTPS, but requested an insecure stylesheet 'http://fonts.googleapis.com/css?family=Open+Sans:400,800,300,600,700'. This request has been blocked; the content must be served over HTTPS. @ https://automationexercise.com/signup:19
+[    8834ms] [ERROR] Mixed Content: The page at 'https://automationexercise.com/signup' was loaded over HTTPS, but requested an insecure stylesheet 'http://fonts.googleapis.com/css?family=Abel'. This request has been blocked; the content must be served over HTTPS. @ https://automationexercise.com/signup:19
+[    8853ms] [VERBOSE] [DOM] Input elements should have autocomplete attributes (suggested: "current-password"): (More info: https://goo.gl/9p2vKq) %o @ https://automationexercise.com/signup:1
+[   65004ms] [ERROR] Mixed Content: The page at 'https://automationexercise.com/account_created' was loaded over HTTPS, but requested an insecure stylesheet 'http://fonts.googleapis.com/css?family=Roboto:400,300,400italic,500,700,100'. This request has been blocked; the content must be served over HTTPS. @ https://automationexercise.com/account_created:19
+[   65004ms] [ERROR] Mixed Content: The page at 'https://automationexercise.com/account_created' was loaded over HTTPS, but requested an insecure stylesheet 'http://fonts.googleapis.com/css?family=Open+Sans:400,800,300,600,700'. This request has been blocked; the content must be served over HTTPS. @ https://automationexercise.com/account_created:19
+[   65004ms] [ERROR] Mixed Content: The page at 'https://automationexercise.com/account_created' was loaded over HTTPS, but requested an insecure stylesheet 'http://fonts.googleapis.com/css?family=Abel'. This request has been blocked; the content must be served over HTTPS. @ https://automationexercise.com/account_created:19
+[   66208ms] [LOG] Banner initialised @ https://s0.2mdn.net/sadbundle/5553653672529644241/js/banner.js:9
+[   66209ms] [LOG] Polite loading scripts @ https://s0.2mdn.net/sadbundle/5553653672529644241/js/banner.js:14
+[   66265ms] [WARNING] Invalid property label set to Grid 1 [ Wrapper ] Missing plugin? gsap.registerPlugin() @ https://s0.2mdn.net/ads/studio/cached_libs/gsap_3.2.4_min.js:10
+[   66265ms] [WARNING] Invalid property label set to Main Grid A | Copy1 + Copy2 +Copy3 + Copy4 + Copy5 | [Grid2] Missing plugin? gsap.registerPlugin() @ https://s0.2mdn.net/ads/studio/cached_libs/gsap_3.2.4_min.js:10
+[   66265ms] [WARNING] Invalid property varParent set to textGrid1 Missing plugin? gsap.registerPlugin() @ https://s0.2mdn.net/ads/studio/cached_libs/gsap_3.2.4_min.js:10
+[   66265ms] [WARNING] Invalid property label set to Main Grid B | CTA + Legal | [Grid3] Missing plugin? gsap.registerPlugin() @ https://s0.2mdn.net/ads/studio/cached_libs/gsap_3.2.4_min.js:10
+[   66265ms] [WARNING] Invalid property varParent set to textGrid1 Missing plugin? gsap.registerPlugin() @ https://s0.2mdn.net/ads/studio/cached_libs/gsap_3.2.4_min.js:10
+[   66266ms] [WARNING] Invalid property label set to Main Grid C |  Copy2+ Copy3 | [Grid4] Missing plugin? gsap.registerPlugin() @ https://s0.2mdn.net/ads/studio/cached_libs/gsap_3.2.4_min.js:10
+[   66266ms] [WARNING] Invalid property varParent set to textGrid2 Missing plugin? gsap.registerPlugin() @ https://s0.2mdn.net/ads/studio/cached_libs/gsap_3.2.4_min.js:10
+[   66266ms] [WARNING] Invalid property label set to Copy 1 Missing plugin? gsap.registerPlugin() @ https://s0.2mdn.net/ads/studio/cached_libs/gsap_3.2.4_min.js:10
+[   66270ms] [WARNING] Invalid property varParent set to textGrid2 Missing plugin? gsap.registerPlugin() @ https://s0.2mdn.net/ads/studio/cached_libs/gsap_3.2.4_min.js:10
+[   66270ms] [WARNING] Invalid property label set to Copy 1 Missing plugin? gsap.registerPlugin() @ https://s0.2mdn.net/ads/studio/cached_libs/gsap_3.2.4_min.js:10
+[   66270ms] [WARNING] Invalid property varParent set to textGrid2 Missing plugin? gsap.registerPlugin() @ https://s0.2mdn.net/ads/studio/cached_libs/gsap_3.2.4_min.js:10
+[   66270ms] [WARNING] Invalid property label set to Copy 2 Missing plugin? gsap.registerPlugin() @ https://s0.2mdn.net/ads/studio/cached_libs/gsap_3.2.4_min.js:10
+[   66271ms] [WARNING] Invalid property varParent set to textGrid4 Missing plugin? gsap.registerPlugin() @ https://s0.2mdn.net/ads/studio/cached_libs/gsap_3.2.4_min.js:10
+[   66271ms] [WARNING] Invalid property label set to Copy 2 Missing plugin? gsap.registerPlugin() @ https://s0.2mdn.net/ads/studio/cached_libs/gsap_3.2.4_min.js:10
+[   66271ms] [WARNING] Invalid property varParent set to textGrid4 Missing plugin? gsap.registerPlugin() @ https://s0.2mdn.net/ads/studio/cached_libs/gsap_3.2.4_min.js:10
+[   66271ms] [WARNING] Invalid property label set to Copy 3 Missing plugin? gsap.registerPlugin() @ https://s0.2mdn.net/ads/studio/cached_libs/gsap_3.2.4_min.js:10
+[   66271ms] [WARNING] Invalid property varParent set to textGrid4 Missing plugin? gsap.registerPlugin() @ https://s0.2mdn.net/ads/studio/cached_libs/gsap_3.2.4_min.js:10
+[   66271ms] [WARNING] Invalid property label set to Copy 3 Missing plugin? gsap.registerPlugin() @ https://s0.2mdn.net/ads/studio/cached_libs/gsap_3.2.4_min.js:10
+[   66271ms] [WARNING] Invalid property varParent set to textGrid4 Missing plugin? gsap.registerPlugin() @ https://s0.2mdn.net/ads/studio/cached_libs/gsap_3.2.4_min.js:10
+[   66271ms] [WARNING] Invalid property label set to Copy 4 Missing plugin? gsap.registerPlugin() @ https://s0.2mdn.net/ads/studio/cached_libs/gsap_3.2.4_min.js:10
+[   66272ms] [WARNING] Invalid property varParent set to textGrid4 Missing plugin? gsap.registerPlugin() @ https://s0.2mdn.net/ads/studio/cached_libs/gsap_3.2.4_min.js:10
+[   66272ms] [WARNING] Invalid property label set to Copy 4 Missing plugin? gsap.registerPlugin() @ https://s0.2mdn.net/ads/studio/cached_libs/gsap_3.2.4_min.js:10
+[   66272ms] [WARNING] Invalid property varParent set to textGrid4 Missing plugin? gsap.registerPlugin() @ https://s0.2mdn.net/ads/studio/cached_libs/gsap_3.2.4_min.js:10
+[   66272ms] [WARNING] Invalid property label set to Copy 5 Missing plugin? gsap.registerPlugin() @ https://s0.2mdn.net/ads/studio/cached_libs/gsap_3.2.4_min.js:10
+[   66272ms] [WARNING] Invalid property varParent set to textGrid2 Missing plugin? gsap.registerPlugin() @ https://s0.2mdn.net/ads/studio/cached_libs/gsap_3.2.4_min.js:10
+[   66272ms] [WARNING] Invalid property label set to Copy 5 Missing plugin? gsap.registerPlugin() @ https://s0.2mdn.net/ads/studio/cached_libs/gsap_3.2.4_min.js:10
+[   66272ms] [WARNING] Invalid property varParent set to textGrid2 Missing plugin? gsap.registerPlugin() @ https://s0.2mdn.net/ads/studio/cached_libs/gsap_3.2.4_min.js:10
+[   66272ms] [WARNING] Invalid property label set to Headlines Style [Text Style 1] Missing plugin? gsap.registerPlugin() @ https://s0.2mdn.net/ads/studio/cached_libs/gsap_3.2.4_min.js:10
+[   66272ms] [WARNING] Invalid property label set to Headlines Style [Text Style 1] Missing plugin? gsap.registerPlugin() @ https://s0.2mdn.net/ads/studio/cached_libs/gsap_3.2.4_min.js:10
+[   66272ms] [WARNING] Invalid property label set to Headlines Style [Text Style 1] Missing plugin? gsap.registerPlugin() @ https://s0.2mdn.net/ads/studio/cached_libs/gsap_3.2.4_min.js:10
+[   66272ms] [WARNING] Invalid property label set to Headlines Style [Text Style 1] Missing plugin? gsap.registerPlugin() @ https://s0.2mdn.net/ads/studio/cached_libs/gsap_3.2.4_min.js:10
+[   66272ms] [WARNING] Invalid property label set to Headlines Style [Text Style 1] Missing plugin? gsap.registerPlugin() @ https://s0.2mdn.net/ads/studio/cached_libs/gsap_3.2.4_min.js:10
+[   66273ms] [WARNING] Invalid property label set to Headlines Style [Text Style 1] Missing plugin? gsap.registerPlugin() @ https://s0.2mdn.net/ads/studio/cached_libs/gsap_3.2.4_min.js:10
+[   66273ms] [WARNING] Invalid property label set to Headlines Style [Text Style 1] Missing plugin? gsap.registerPlugin() @ https://s0.2mdn.net/ads/studio/cached_libs/gsap_3.2.4_min.js:10
+[   66273ms] [WARNING] Invalid property label set to Headlines Style [Text Style 1] Missing plugin? gsap.registerPlugin() @ https://s0.2mdn.net/ads/studio/cached_libs/gsap_3.2.4_min.js:10
+[   66273ms] [WARNING] Invalid property label set to Headlines Style [Text Style 1] Missing plugin? gsap.registerPlugin() @ https://s0.2mdn.net/ads/studio/cached_libs/gsap_3.2.4_min.js:10
+[   66273ms] [WARNING] Invalid property varParent set to textGrid3 Missing plugin? gsap.registerPlugin() @ https://s0.2mdn.net/ads/studio/cached_libs/gsap_3.2.4_min.js:10
+[   66273ms] [WARNING] Invalid property label set to Headlines Style [Text Style 1] Missing plugin? gsap.registerPlugin() @ https://s0.2mdn.net/ads/studio/cached_libs/gsap_3.2.4_min.js:10
+[   66273ms] [WARNING] Invalid property varParent set to textGrid3 Missing plugin? gsap.registerPlugin() @ https://s0.2mdn.net/ads/studio/cached_libs/gsap_3.2.4_min.js:10
+[   66274ms] [WARNING] Invalid property varParent set to textGrid1 Missing plugin? gsap.registerPlugin() @ https://s0.2mdn.net/ads/studio/cached_libs/gsap_3.2.4_min.js:10
+[   66274ms] [WARNING] Invalid property label set to Headlines Style [Text Style 1] Missing plugin? gsap.registerPlugin() @ https://s0.2mdn.net/ads/studio/cached_libs/gsap_3.2.4_min.js:10
+[   66274ms] [WARNING] Invalid property varParent set to textGrid3 Missing plugin? gsap.registerPlugin() @ https://s0.2mdn.net/ads/studio/cached_libs/gsap_3.2.4_min.js:10
+[   66274ms] [WARNING] Invalid property label set to Headlines Style [Text Style 1] Missing plugin? gsap.registerPlugin() @ https://s0.2mdn.net/ads/studio/cached_libs/gsap_3.2.4_min.js:10
+[   66274ms] [WARNING] Invalid property varParent set to textGrid3 Missing plugin? gsap.registerPlugin() @ https://s0.2mdn.net/ads/studio/cached_libs/gsap_3.2.4_min.js:10
