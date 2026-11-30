@@ -17,7 +17,7 @@ jobs:
   steps:
     - name: Checkout code
       uses: actions/checkout@v4
-        #Récupère le code du dépôt pour l'exécuter sur la machine virtuelle
+      #Récupère le code du dépôt pour l'exécuter sur la machine virtuelle
 
 
     - name: Setup Node.js
@@ -25,7 +25,7 @@ jobs:
       with:
         node-version: '24'
         cache: 'npm'
-          #Installe Node.js version 24 et met en cache les dépendances npm pour accélérer les builds futurs
+      #Installe Node.js version 24 et met en cache les dépendances npm pour accélérer les builds futurs
         
     - name: Install dependencies
       run: npm ci
@@ -40,17 +40,17 @@ jobs:
       with:
         distribution: 'temurin'
         java-version: '21'
-        #Installe Java version 21 pour générer les rapports Allure et met en cache les dépendances Maven
+      #Installe Java version 21 pour générer les rapports Allure et met en cache les dépendances Maven
       
     - name: install allure CLI
       run: npm install -g allure-commandline --save-dev
       
-    - name: create allre report folder
+    - name: create allure report folder
       run: 
         mkdir -p allure-results
         mkdir -p rapports/videos
         mkdir -p rapports/screenshots
-        #Crée les dossiers nécessaires pour stocker les résultats des tests Allure, les vidéos et les captures d'écran des tests Playwright
+      #Crée les dossiers nécessaires pour stocker les résultats des tests Allure, les vidéos et les captures d'écran des tests Playwright
 
     - name: create .env file
       run: |
