@@ -14,77 +14,77 @@ jobs:
     runs-on: ubuntu-latest
     #machine virtuelle ubuntu-latest du github
 
-  steps:
-    - name: Checkout code
-      uses: actions/checkout@v4
-      #Récupère le code du dépôt pour l'exécuter sur la machine virtuelle
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+        #Récupère le code du dépôt pour l'exécuter sur la machine virtuelle
 
 
-    - name: Setup Node.js
-      uses: actions/setup-node@v4
-      with:
-        node-version: '24'
-        cache: 'npm'
-      #Installe Node.js version 24 et met en cache les dépendances npm pour accélérer les builds futurs
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: 'npm'
+        #Installe Node.js version 24 et met en cache les dépendances npm pour accélérer les builds futurs
         
-    - name: Install dependencies
-      run: npm ci
-      #Installe les dépendances du projet définies dans le fichier package-lock.json
+      - name: Install dependencies
+        run: npm ci
+        #Installe les dépendances du projet définies dans le fichier package-lock.json
 
-    - name: Install playwright browsers
-      run: npx playwright install --with-deps chromium 
-      #Télécharge chromium sur la machine virtuelle pour exécuter les tests Playwright
+      - name: Install playwright browsers
+        run: npx playwright install --with-deps chromium
+        #Télécharge chromium sur la machine virtuelle pour exécuter les tests Playwright
 
-    - name: install java (pour allure)
-      uses: actions/setup-java@v4
-      with:
-        distribution: 'temurin'
-        java-version: '21'
-      #Installe Java version 21 pour générer les rapports Allure et met en cache les dépendances Maven
+      - name: install java (pour allure)
+        uses: actions/setup-java@v4
+        with:
+          distribution: 'temurin'
+          java-version: '21'
+        #Installe Java version 21 pour générer les rapports Allure et met en cache les dépendances Maven
       
-    - name: install allure CLI
-      run: npm install -g allure-commandline --save-dev
+      - name: install allure CLI
+        run: npm install -g allure-commandline --save-dev
       
-    - name: create allure report folder
-      run: 
-        mkdir -p allure-results
-        mkdir -p rapports/videos
-        mkdir -p rapports/screenshots
-      #Crée les dossiers nécessaires pour stocker les résultats des tests Allure, les vidéos et les captures d'écran des tests Playwright
+      - name: create allure report folder
+        run: |
+          mkdir -p allure-results
+          mkdir -p rapports/videos
+          mkdir -p rapports/screenshots
+        #Crée les dossiers nécessaires pour stocker les résultats des tests Allure, les vidéos et les captures d'écran des tests Playwright
 
-    - name: create .env file
-      run: |
-       echo "BASE_URL=${secrets.BASE_URL}" >> .env
-       echo "TESST_USER_EMAIL=${secrets.TEST_USER_EMAIL}" >> .env
-       echo "TEST_USER_PASSWORD=${secrets.TEST_USER_PASSWORD}" >> .env
+      - name: create .env file
+        run: |
+          echo "BASE_URL=${{ secrets.BASE_URL }}" >> .env
+          echo "TEST_USER_EMAIL=${{ secrets.TEST_USER_EMAIL }}" >> .env
+          echo "TEST_USER_PASSWORD=${{ secrets.TEST_USER_PASSWORD }}" >> .env
 
-      #Crée un fichier .env avec l'URL de base pour les tests Playwright    
+        #Crée un fichier .env avec l'URL de base pour les tests Playwright
 
-    - name: Run  tests
-      run: npm test
-      continue-on-error: true
-      #Exécute le workflow de tests Playwright défini dans le fichier package.json. L'option continue-on-error: true permet au workflow de continuer même si les tests échouent, afin de générer les rapports Allure.
-      env:
-       CI: true
+      - name: Run  tests
+        run: npm test
+        continue-on-error: true
+        #Exécute le workflow de tests Playwright défini dans le fichier package.json. L'option continue-on-error: true permet au workflow de continuer même si les tests échouent, afin de générer les rapports Allure.
+        env:
+          CI: true
 
-    - name: Generate Allure report
-      run: allure generate allure-results --clean -o allure-report
-      if: always()
-      #Génère le rapport Allure à partir des résultats des tests stockés dans le dossier allure-results et le place dans le dossier allure-report. L'option --clean supprime les anciens rapports avant de générer le nouveau.
+      - name: Generate Allure report
+        run: allure generate allure-results --clean -o allure-report
+        if: always()
+        #Génère le rapport Allure à partir des résultats des tests stockés dans le dossier allure-results et le place dans le dossier allure-report. L'option --clean supprime les anciens rapports avant de générer le nouveau.
     
-    - name: Upload Allure report
-      uses: actions/upload-artifact@v4
-      if: always()
-      with:
-        name: allure-report
-        path: allure-report
+      - name: Upload Allure report
+        uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: allure-report
+          path: allure-report
 
-    - name: deploy allure report to github pages
-      uses: peaceiris/actions-gh-pages@v4
-      if: github.ref == 'refs/heads/main'
-      with:
-        github_token: ${{ secrets.GITHUB_TOKEN }}
-        publish_dir: ./allure-report
+      - name: deploy allure report to github pages
+        uses: peaceiris/actions-gh-pages@v4
+        if: github.ref == 'refs/heads/main'
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./allure-report
         
          
          
